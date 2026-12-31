@@ -160,6 +160,14 @@ public final class LanguageProof {
         text("tile-runtime", "settings.display", "Skærm og fliser");
         text("tile-runtime", "credits.danish", "Kvaek · Dansk oversættelse");
         text("sportmonitor", "menu", "Ydelse");
+        select("tr_TR");
+        text("tile-runtime", "settings.display", "Ekran ve kutucuklar");
+        text("tile-runtime", "settings.vehicle", "Araç tercihleri");
+        text("tile-runtime", "tile.page.coolant", "Soğutma sıvısı sıcaklığı");
+        text("sportmonitor", "menu", "Performans");
+        text("offroadmonitor", "instrument.compass", "Pusula");
+        text("ambient-rgb", "custom", "Özel");
+        text("lifecycle-sound", "welcome", "Karşılama sesi");
         select("sv_SE");
         text("tile-runtime", "settings.vehicle", "Vehicle preferences");
         text("language-proof", "fallback", custom ? "My English" : "English");
@@ -177,7 +185,7 @@ class LanguageTest(unittest.TestCase):
         for module, directory in MODULES.items():
             with self.subTest(module=module):
                 resources = translations(directory, module)
-                for tag in ('bg', 'da', 'de', 'en', 'es', 'fr', 'hr', 'it', 'nl', 'pl', 'pt', 'ro', 'ru', 'uk'):
+                for tag in ('bg', 'da', 'de', 'en', 'es', 'fr', 'hr', 'it', 'nl', 'pl', 'pt', 'ro', 'ru', 'tr', 'uk'):
                     self.assertIn(f'moi3/{module}/i18n/{tag}.properties', resources)
 
     @unittest.skipUnless(shutil.which('javac') and shutil.which('java') and all(jar.is_file() for jar in JARS),

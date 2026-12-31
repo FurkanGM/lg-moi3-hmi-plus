@@ -60,7 +60,7 @@ def translations(directory, module):
     prefix = 'moi3/' + module + '/i18n/'
     files = {path.name: path.read_bytes()
              for path in sorted((directory / 'resources' / prefix).glob('*.properties'))}
-    required = {f'{tag}.properties' for tag in ('bg', 'da', 'de', 'en', 'es', 'fr', 'hr', 'it', 'nl', 'pl', 'pt', 'ro', 'ru', 'uk')}
+    required = {f'{tag}.properties' for tag in ('bg', 'da', 'de', 'en', 'es', 'fr', 'hr', 'it', 'nl', 'pl', 'pt', 'ro', 'ru', 'tr', 'uk')}
     if not required.issubset(files):
         raise ValueError(f'Missing {module} translations: {sorted(required - files.keys())}')
     entries = {}

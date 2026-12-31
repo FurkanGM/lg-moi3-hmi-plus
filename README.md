@@ -39,7 +39,7 @@ Support is limited to the SEAT/CUPRA configuration above. **Do not install this 
 - Compare cluster speed with real vehicle speed, see instant consumption and check engine warm-up at a glance.
 - Choose kW, hp or PS for power readings and select the speed source for Shift light and Launch timer.
 - Choose separate map sources for the digital cockpit and Home, including **Apple CarPlay**.
-- HMI+ now supports [14 languages](#supported-languages), including Bulgarian and Ukrainian.
+- HMI+ now supports [15 languages](#supported-languages), including Turkish, Bulgarian and Ukrainian.
 
 | Ring | Signal Scope | Picture Frame |
 | --- | --- | --- |
@@ -114,7 +114,7 @@ Scroll to the bottom of **System settings** and select **HMI+**.
 
 ### Supported languages
 
-HMI+ uses the language selected in **System settings → Language**. HMI+ supports **14 languages** — Bulgarian, Croatian, Danish, Dutch, English, French, German, Italian, Polish, Portuguese, Romanian, Russian, Spanish and Ukrainian.
+HMI+ uses the language selected in **System settings → Language**. HMI+ supports **15 languages** — Bulgarian, Croatian, Danish, Dutch, English, French, German, Italian, Polish, Portuguese, Romanian, Russian, Spanish, Turkish and Ukrainian.
 
 If a translation is unavailable, HMI+ displays the text in English. Some Ukrainian navigation and CarPlay labels use English.
 
