@@ -52,6 +52,11 @@ public final class HmiLanguage {
         return current.revision;
     }
 
+    /** Locale of the factory GUI language, for language-specific casing. */
+    public static Locale locale() {
+        return current.locale;
+    }
+
     public static String text(String module, String key) {
         return text(module, key, key);
     }

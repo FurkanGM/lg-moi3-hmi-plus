@@ -18,14 +18,16 @@ final class ThemeKit {
 
     private static final java.util.HashMap<String, String[]> UPPER = new java.util.HashMap<String, String[]>();
 
-    /** The word in upper case; the upper-cased copy is kept until the catalogue text (the language) changes. */
+    /** The word in upper case; the upper-cased copy is kept until the catalogue text or the language changes. */
     static String up(ThemeData.Words words, String key) {
         String raw = words.text(key);
+        Locale locale = TileText.locale();
+        String language = locale.getLanguage();
         synchronized (UPPER) {
             String[] entry = UPPER.get(key);
-            if (entry != null && entry[0].equals(raw)) return entry[1];
-            String upper = raw.toUpperCase(Locale.ROOT);
-            if (UPPER.size() < 256) UPPER.put(key, new String[] {raw, upper});
+            if (entry != null && entry[0].equals(raw) && entry[2].equals(language)) return entry[1];
+            String upper = raw.toUpperCase(locale);
+            if (UPPER.size() < 256) UPPER.put(key, new String[] {raw, upper, language});
             return upper;
         }
     }

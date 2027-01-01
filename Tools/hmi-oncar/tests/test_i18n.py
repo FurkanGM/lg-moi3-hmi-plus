@@ -162,7 +162,7 @@ public final class LanguageProof {
         text("sportmonitor", "menu", "Ydelse");
         select("tr_TR");
         text("tile-runtime", "settings.display", "Ekran ve kutucuklar");
-        text("tile-runtime", "settings.vehicle", "Araç tercihleri");
+        text("tile-runtime", "settings.vehicle", "Araç ayarları");
         text("tile-runtime", "tile.page.coolant", "Soğutma sıvısı sıcaklığı");
         text("sportmonitor", "menu", "Performans");
         text("offroadmonitor", "instrument.compass", "Pusula");
