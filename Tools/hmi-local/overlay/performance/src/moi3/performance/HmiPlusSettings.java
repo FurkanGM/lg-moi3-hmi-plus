@@ -9,13 +9,15 @@ public final class HmiPlusSettings {
     static final int CREDIT_DEVELOPER=520,CREDIT_CO_DEVELOPER=521,CREDIT_THANKS=522,CREDIT_DISTRIBUTION=523,CREDIT_COPYRIGHT=524,CREDIT_NO_THANKS=525;
     static final int CREDIT_POLISH=526,CREDIT_PORTUGUESE=527,CREDIT_DFERRANDIZMONT=528,CREDIT_FRENCH=529;
     static final int CREDIT_PURCHASE_WARNING=530,CREDIT_CARPLAY=531,CREDIT_RUSSIAN=532,CREDIT_DANISH=533,CREDIT_BULGARIAN=534,CREDIT_LONSDALEITE=535;
+    static final int CREDIT_TURKISH=536;
     private HmiPlusSettings(){}
     // Optional modules use this marker to keep their authored preferences in the hub.
     public static boolean consolidated(){return true;}
     static boolean owns(int kind){return kind>=DISPLAY&&kind<=NATIVE_NAVIGATION||kind>=CREDITS&&kind<=SOUNDS;}
-    static boolean creditInformation(int kind){return kind>=CREDIT_DEVELOPER&&kind<=CREDIT_LONSDALEITE;}
+    static boolean creditInformation(int kind){return kind>=CREDIT_DEVELOPER&&kind<=CREDIT_TURKISH;}
     static boolean creditNote(int kind){return kind>=CREDIT_DISTRIBUTION&&kind<=CREDIT_COPYRIGHT||kind==CREDIT_PURCHASE_WARNING;}
     static int[] creditRows(){return new int[]{CREDIT_DEVELOPER,CREDIT_CO_DEVELOPER,CREDIT_CARPLAY,CREDIT_LONSDALEITE,CREDIT_DFERRANDIZMONT,CREDIT_FRENCH,CREDIT_POLISH,CREDIT_PORTUGUESE,CREDIT_RUSSIAN,CREDIT_DANISH,CREDIT_BULGARIAN,
+        CREDIT_TURKISH,
         CREDIT_THANKS,CREDIT_NO_THANKS,CREDIT_DISTRIBUTION,CREDIT_PURCHASE_WARNING,CREDIT_COPYRIGHT};}
     static int[] kinds(){
         int[] rows={DISPLAY,MAPS,VEHICLE,CUSTOMIZATION,UPDATES,STARTSCREEN,RESOURCES,CREDITS};
@@ -51,6 +53,7 @@ public final class HmiPlusSettings {
             case CREDIT_RUSSIAN:return text("credits.russian");
             case CREDIT_DANISH:return text("credits.danish");
             case CREDIT_BULGARIAN:return text("credits.bulgarian");
+            case CREDIT_TURKISH:return text("credits.turkish");
             case CREDIT_THANKS:return text("credits.thanks");
             case CREDIT_NO_THANKS:return text("credits.noThanks");
             case CREDIT_DISTRIBUTION:return text("credits.distribution");
