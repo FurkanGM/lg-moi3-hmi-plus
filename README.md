@@ -204,3 +204,4 @@ CarPlay integration by [keepdying](https://github.com/keepdying).
 | Polish | [Fistacho](https://github.com/Fistacho) |
 | Portuguese | [pedrocampota](https://github.com/pedrocampota) |
 | Russian | [alexeyvolodin](https://github.com/alexeyvolodin) |
+| Turkish | [FurkanGM](https://github.com/FurkanGM) |
